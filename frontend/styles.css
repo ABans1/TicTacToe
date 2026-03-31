@@ -1,0 +1,149 @@
+:root {
+  color-scheme: dark;
+  font-family: Inter, system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #0b1020;
+  color: #f2f6ff;
+}
+
+.container {
+  min-height: 100dvh;
+  display: grid;
+  place-items: center;
+  padding: 16px;
+}
+
+.card {
+  width: 100%;
+  max-width: 560px;
+  background: #131b33;
+  border: 1px solid #2a355a;
+  border-radius: 14px;
+  padding: 16px;
+}
+
+h1 {
+  margin: 0 0 8px;
+}
+
+h2 {
+  margin: 14px 0 8px;
+  font-size: 1rem;
+}
+
+.subtext {
+  margin: 0 0 16px;
+  opacity: 0.75;
+}
+
+.status-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+  background: #0e1730;
+  padding: 10px;
+  border-radius: 10px;
+  border: 1px solid #27345d;
+}
+
+.status-grid span {
+  opacity: 0.75;
+  margin-right: 6px;
+}
+
+.actions,
+.join-row {
+  margin-top: 12px;
+  display: grid;
+  gap: 8px;
+}
+
+.actions {
+  grid-template-columns: repeat(2, 1fr);
+}
+
+button,
+input {
+  border-radius: 8px;
+  border: 1px solid #394a7c;
+  background: #1a2750;
+  color: #f2f6ff;
+  padding: 10px 12px;
+}
+
+button {
+  font-weight: 600;
+  cursor: pointer;
+}
+
+button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+input::placeholder {
+  color: #a8b7e7;
+}
+
+.join-row {
+  grid-template-columns: 1fr auto;
+}
+
+.match-list-wrap {
+  margin-top: 12px;
+}
+
+#match-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 6px;
+}
+
+#match-list li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #0e1730;
+  border: 1px solid #27345d;
+  border-radius: 8px;
+  padding: 8px;
+  gap: 8px;
+}
+
+.board {
+  margin-top: 14px;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 8px;
+}
+
+.cell {
+  height: 84px;
+  font-size: 2rem;
+  font-weight: 700;
+}
+
+.message {
+  min-height: 24px;
+  margin: 14px 0 0;
+  color: #b8c8ff;
+}
+
+@media (max-width: 520px) {
+  .actions {
+    grid-template-columns: 1fr;
+  }
+
+  .status-grid {
+    grid-template-columns: 1fr;
+  }
+}

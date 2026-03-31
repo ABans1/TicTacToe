@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Nakama Tic-Tac-Toe</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main class="container">
+      <section class="card">
+        <h1>Multiplayer Tic-Tac-Toe</h1>
+        <p class="subtext">Server-authoritative gameplay powered by Nakama</p>
+
+        <div class="status-grid">
+          <div><span>Player:</span> <strong id="username">-</strong></div>
+          <div><span>Symbol:</span> <strong id="symbol">-</strong></div>
+          <div><span>Match:</span> <strong id="match-id">-</strong></div>
+          <div><span>Status:</span> <strong id="status">Disconnected</strong></div>
+          <div><span>Turn:</span> <strong id="turn">-</strong></div>
+          <div><span>Winner:</span> <strong id="winner">-</strong></div>
+        </div>
+
+        <div class="actions">
+          <button id="connect-btn">Connect</button>
+          <button id="create-btn" disabled>Create Room</button>
+          <button id="list-btn" disabled>Discover Rooms</button>
+          <button id="auto-btn" disabled>Auto Matchmake</button>
+        </div>
+
+        <div class="join-row">
+          <input id="manual-match-id" placeholder="Paste match id to join" />
+          <button id="join-btn" disabled>Join Match</button>
+        </div>
+
+        <div class="match-list-wrap">
+          <h2>Discovered Rooms</h2>
+          <ul id="match-list"></ul>
+        </div>
+
+        <div id="board" class="board"></div>
+        <p id="message" class="message"></p>
+      </section>
+    </main>
+    <script type="module" src="./main.js"></script>
+  </body>
+  </html>
